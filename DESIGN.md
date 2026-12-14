@@ -49,6 +49,7 @@ Morning mist over the Sintra hills. Light, calm, no dark theme (user-pinned). On
 - **One action colour.** Moss is only for the WhatsApp action and focus. Links are moss-deep, underlined.
 - **Warm light is a thread, not a fill.** `--light` appears on fact separators, step circles, and text selection. Never on text (fails contrast).
 - **Heather** comes from the logo; reserved, not yet used in UI.
+- **Logo** lives in `brand/`: `cqa-mark.svg` (heather line, moss-deep CQA; footer, avatar), `favicon.svg` and `apple-touch-icon.png` (the Q alone, the only form that reads at 16 to 32px), `cqa-lockup.svg` and `wordmark.svg` (Bricolage 500, outlined), `instagram-1080.png`. The 2026 refresh of `images/vectorial.svg`: same line, brain, hearts and letters, ring text dropped, recoloured.
 - **The serra** (`svg.serra`) is the real Sintra skyline (traced from a photo taken from the east: Cruz Alta, then Pena on the ridge). It appears twice: under the hero and rising into the footer. Never between other sections, never flipped, never a generic wave.
 - **Motion:** the hero ridges rise and the portrait clears once on load, only under `prefers-reduced-motion: no-preference`. The phone dock fades in with a scroll timeline.
 - **Photos are real** (Catarina, her consulting room). Never stock, never generated. No testimonials (OPP deontology).
