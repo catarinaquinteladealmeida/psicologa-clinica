@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://catarinaquinteladealmeida.github.io/psicologa-clinica/sitemap.xml
